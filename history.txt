@@ -1,0 +1,169 @@
+Controls:
+SPACE - Capture frame + analyze
+D - Input actual depth (cm)
+W - Input actual weight (kg)
+Q/ESC - Quit
+C - Change color scheme
+Starting camera...
+Depth Scale: 0.0010000000474974513
+Warming up camera...
+Camera ready!
+Capture 1: ROI=(64, 168, 448, 158), Height=9.3cm, Weight=4.47kg
+DEBUG volume_m3=0.0019287077011540532
+
+--- Enter Actual Measurements ---
+Actual depth (cm) or Enter to skip: 8.9
+Recorded actual depth: 8.9cm
+Actual weight (kg) or Enter to skip: 4.9
+Recorded actual weight: 4.9kg
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0
+Capture 2: ROI=(64, 168, 448, 158), Height=9.9cm, Weight=5.83kg
+DEBUG volume_m3=0.0025127953849732876
+
+--- Enter Actual Measurements ---
+Actual depth (cm) or Enter to skip: 10
+Recorded actual depth: 10.0cm
+Actual weight (kg) or Enter to skip: 5.9
+Recorded actual weight: 5.9kg
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0
+Color scheme: 1
+Color scheme: 2
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0
+Capture 3: ROI=(64, 168, 448, 158), Height=13.2cm, Weight=7.20kg
+DEBUG volume_m3=0.0031064730137586594
+
+--- Enter Actual Measurements ---
+Actual depth (cm) or Enter to skip: 12.5
+Recorded actual depth: 12.5cm
+Actual weight (kg) or Enter to skip: 6.9
+Recorded actual weight: 6.9kg
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0
+Capture 4: ROI=(64, 168, 448, 158), Height=16.0cm, Weight=8.67kg
+DEBUG volume_m3=0.003739448729902506
+
+--- Enter Actual Measurements ---
+Actual depth (cm) or Enter to skip: 15
+Recorded actual depth: 15.0cm
+Actual weight (kg) or Enter to skip: 8
+Recorded actual weight: 8.0kg
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0
+Capture 5: ROI=(64, 168, 448, 158), Height=20.1cm, Weight=9.96kg
+DEBUG volume_m3=0.004294170066714287
+
+--- Enter Actual Measurements ---
+Actual depth (cm) or Enter to skip: 18
+Recorded actual depth: 18.0cm
+Actual weight (kg) or Enter to skip: 9.05
+Recorded actual weight: 9.05kg
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0
+Capture 6: ROI=(64, 168, 448, 158), Height=20.9cm, Weight=11.23kg
+DEBUG volume_m3=0.004841321613639593
+
+--- Enter Actual Measurements ---
+Actual depth (cm) or Enter to skip: 19
+Recorded actual depth: 19.0cm
+Actual weight (kg) or Enter to skip: 10.05
+Recorded actual weight: 10.05kg
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0
+Capture 7: ROI=(64, 168, 448, 158), Height=22.1cm, Weight=12.62kg
+DEBUG volume_m3=0.005442502908408642
+
+--- Enter Actual Measurements ---
+Actual depth (cm) or Enter to skip: 20.8
+Recorded actual depth: 20.8cm
+Actual weight (kg) or Enter to skip: 11.1
+Recorded actual weight: 11.1kg
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0
+Capture 8: ROI=(64, 168, 448, 158), Height=23.1cm, Weight=13.50kg
+DEBUG volume_m3=0.005821547470986843
+
+--- Enter Actual Measurements ---
+Actual depth (cm) or Enter to skip: 22
+Recorded actual depth: 22.0cm
+Actual weight (kg) or Enter to skip: 11.7
+Recorded actual weight: 11.7kg
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0
+Capture 9: ROI=(64, 168, 448, 158), Height=23.8cm, Weight=13.93kg
+DEBUG volume_m3=0.006006542593240738
+
+--- Enter Actual Measurements ---
+Actual depth (cm) or Enter to skip: 22.5
+Recorded actual depth: 22.5cm
+Actual weight (kg) or Enter to skip: 12.1
+Recorded actual weight: 12.1kg
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0
+Capture 10: ROI=(64, 168, 448, 158), Height=24.0cm, Weight=14.47kg
+DEBUG volume_m3=0.006239198613911867
+
+--- Enter Actual Measurements ---
+Actual depth (cm) or Enter to skip: 23
+Recorded actual depth: 23.0cm
+Actual weight (kg) or Enter to skip: 12.5
+Recorded actual weight: 12.5kg
+Color scheme: 3
+Color scheme: 4
+Color scheme: 5
+Color scheme: 6
+Color scheme: 7
+Color scheme: 8
+Color scheme: 0

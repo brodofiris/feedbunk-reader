@@ -1,0 +1,2 @@
+source /opt/ros/humble/setup.bash
+ros2 launch launch/depth_stream.launch.py
